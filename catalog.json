@@ -160,7 +160,8 @@
      "groups": [
       {"name": {"en":"Language models","uk":"Мовні моделі","ru":"Языковые модели"}, "items": [
         {"n":"Ollama","r":"ollama/ollama","w":"Ollama.Ollama","d":{"en":"Run LLMs locally with one command","uk":"Локальний запуск LLM однією командою","ru":"Локальный запуск LLM одной командой"}},
-        {"n":"Jan","r":"janhq/jan","w":"Jan.Jan","d":{"en":"Offline ChatGPT-style app with local models","uk":"Офлайн-чат у стилі ChatGPT з локальними моделями","ru":"Офлайн-чат в стиле ChatGPT с локальными моделями"}}
+        {"n":"Jan","r":"janhq/jan","w":"Jan.Jan","d":{"en":"Offline ChatGPT-style app with local models","uk":"Офлайн-чат у стилі ChatGPT з локальними моделями","ru":"Офлайн-чат в стиле ChatGPT с локальными моделями"}},
+        {"n":"Orkas","r":"Orkas-AI/Orkas","w":"Orkas-AI.Orkas","d":{"en":"Desktop AI workspace for projects and local agents","uk":"Робочий простір ШІ для проєктів і локальних агентів","ru":"Рабочее пространство ИИ для проектов и локальных агентов"}}
       ]},
       {"name": {"en":"Images and speech","uk":"Зображення та мовлення","ru":"Изображения и речь"}, "items": [
         {"n":"ComfyUI","r":"Comfy-Org/ComfyUI","w":"Comfy.ComfyUI-Desktop","d":{"en":"Node-based Stable Diffusion image generation","uk":"Генерація зображень Stable Diffusion на вузлах","ru":"Генерация изображений Stable Diffusion на нодах"}},
